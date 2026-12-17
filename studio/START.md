@@ -1,5 +1,7 @@
 In the REA animation workspace only, a bare footrace title requests a complete narrated 40–60 second animated Short. Immediately run ./studio/race "exact title" from the repository root and review according to studio/RACE.md. Use only DeepSeek V4.1 Flash 1214 Max.
 
+For every new animated Short, follow docs/PERFORMANCE_STANDARD.md through the acting proof, physical contact, facial reaction, dialogue, decoded review and correction cycle. Adapt it to the new topic. A plain production title is enough. Use the original 3D workflow for complex stories. The historical graphic demos are optional references. For the latest Midnight Masks cut use ./make_performance.sh after install. For the original v1 release use ./make_midnight_masks.sh --final. Never publish another film without explicit authorization.
+
 # One-brief studio
 
 In this studio a bare coastal story title requests a complete 40–60 second animated Short. Immediately run ./studio/film "exact title" from the repository root and follow studio/COAST.md for review. Use only DeepSeek V4.1 Flash 1214 Max. This route supersedes old demo and paperwork directions for supported stories.

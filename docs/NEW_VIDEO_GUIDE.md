@@ -1,5 +1,7 @@
 # Make a new original film
 
+For every new animated Short, follow docs/PERFORMANCE_STANDARD.md through the acting proof, physical contact, facial reaction, dialogue, decoded review and correction cycle. Adapt it to the new topic. A plain production title is enough. Use the original 3D workflow for complex stories. The historical graphic demos are optional references. For the latest Midnight Masks cut use ./make_performance.sh after install. For the original v1 release use ./make_midnight_masks.sh --final. Never publish another film without explicit authorization.
+
 This repo is a working production kit, not a single-scene demo. The included film is the reference implementation for a **40–60 second, 9:16, 30 fps, narrated, captioned, fully local 3D Short**.
 
 ## One-paragraph brief for a new film

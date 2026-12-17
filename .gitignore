@@ -24,3 +24,6 @@ Thumbs.db
 *.swp
 __pycache__/
 *.py[cod]
+
+# Rebuildable performance renders and release assets
+projects/*/performance_work/

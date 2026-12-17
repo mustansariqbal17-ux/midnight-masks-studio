@@ -2,7 +2,11 @@
 
 **A complete, installable local studio for original cinematic vertical 3D Shorts — with the full reproducible production of _Midnight Masks: City Bank Heist_.**
 
-Four masked robbers crack City Bank at midnight, ignore every dollar in the vault, and steal back one yellow deed hidden in safe-deposit box seven. They stamp it with the bank's own seal. By sunrise, the bank is **Mara's Bakery**.
+Four thieves ignore a fortune to recover the evidence that will return a bakery to its owners.
+
+**[Watch the performance edition](https://github.com/mustansariqbal17-ux/midnight-masks-studio/releases/download/v2.0.0/midnight-masks-v2.mp4)** · [Release and edit kit](https://github.com/mustansariqbal17-ux/midnight-masks-studio/releases/tag/v2.0.0) · [Rebuild instructions](docs/RELEASE_NOTES_v2.0.0.md) · [Workflow for every new Short](docs/PERFORMANCE_STANDARD.md)
+
+After setup, run `./make_performance.sh` for the current version. The workflow below documents the original v1 film.
 
 This repository is the actual production kit used to make that film, packaged so another coding agent can install it, rebuild the exact film, or make a new original film with the same standards.
 

@@ -3,10 +3,11 @@ from difflib import SequenceMatcher
 import numpy as np,re
 from scipy.signal import resample_poly
 from produce import here
-def align(cues,n,refs):
+def align(cues,n,refs,model=None):
     from faster_whisper import WhisperModel
-    folder=next((here.parent/'raw/models/models--Systran--faster-whisper-base.en/snapshots').glob('*'))
-    model=WhisperModel(str(folder),device='cpu',compute_type='int8',cpu_threads=4,local_files_only=True)
+    if model is None:
+        folder=next((here.parent/'raw/models/models--Systran--faster-whisper-base.en/snapshots').glob('*'))
+        model=WhisperModel(str(folder),device='cpu',compute_type='int8',cpu_threads=4,local_files_only=True)
     stem=np.zeros(n*1600,np.float32)
     for f,a in cues:stem[f*1600:f*1600+len(a)]=a
     segs,_=model.transcribe(resample_poly(stem,1,3),language='en',beam_size=1,word_timestamps=True,condition_on_previous_text=False)

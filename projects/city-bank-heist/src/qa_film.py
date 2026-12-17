@@ -63,7 +63,8 @@ if aud:
     tail = log.split('Summary:')[-1]
     audio_metrics = {'integrated_lufs': float(re.findall(r'I:\s+([-\d.]+)', tail)[0]), 'lra_lu': float(re.findall(r'LRA:\s+([-\d.]+)', tail)[0]), 'true_peak_dbtp': float(re.findall(r'Peak:\s+([-\d.]+)', tail)[0]), 'codec': aud['codec_name'], 'sample_rate': int(aud['sample_rate']), 'channels': aud['channels'], 'duration': float(aud.get('duration', 0))}
 # captions coverage / timing validation
-caps = json.loads((P / 'master/captions.json').read_text()); cap_ok = all(0 <= c['start'] < c['end'] <= TOTAL and (c['end'] - c['start']) >= 10 for c in caps) and all(a['end'] <= b['start'] for a, b in zip(caps, caps[1:]))
+cap_path = Path(sys.argv[3]) if len(sys.argv)>3 else P / 'master/captions.json'
+caps = json.loads(cap_path.read_text()); cap_ok = all(0 <= c['start'] < c['end'] <= TOTAL and (c['end'] - c['start']) >= 10 for c in caps) and all(a['end'] <= b['start'] for a, b in zip(caps, caps[1:]))
 covered = sum(c['end'] - c['start'] for c in caps)
 checks = {
     'frame_count_expected': N == TOTAL, 'dimensions_1080x1920': [v['width'], v['height']] == [1080, 1920] or [v['width'], v['height']] == [540, 960],
@@ -72,7 +73,7 @@ checks = {
     'true_peak_at_most_-1.5': (audio_metrics.get('true_peak_dbtp', 9) <= -1.5) if audio_metrics else False,
     'captions_valid': cap_ok, 'all_shots_have_motion': all(s['active_pairs_pct'] >= 85 for s in shots),
 }
-report = {'file': str(video), 'frames': N, 'expected_frames': TOTAL, 'seconds': round(N / fps, 3), 'width': v['width'], 'height': v['height'], 'fps': fps, 'codec': v['codec_name'], 'luma_median_0_255': round(luma_med, 1),
+report = {'file': video.name, 'frames': N, 'expected_frames': TOTAL, 'seconds': round(N / fps, 3), 'width': v['width'], 'height': v['height'], 'fps': fps, 'codec': v['codec_name'], 'luma_median_0_255': round(luma_med, 1),
           'black_frames': len(black), 'near_duplicate_pairs': len(dups), 'active_pairs': active, 'active_pairs_pct': round(active / max(1, N - 1) * 100, 2), 'largest_picture_changes_s': changes_s[:12],
           'audio': audio_metrics, 'captions': {'cards': len(caps), 'covered_frames': covered, 'coverage_pct_of_runtime': round(100 * covered / TOTAL, 1), 'max_card_seconds': round(max((c['end'] - c['start']) / fps for c in caps), 2), 'min_card_seconds': round(min((c['end'] - c['start']) / fps for c in caps), 2)},
           'shots': shots, 'checks': checks, 'verdict': 'PASS' if all(checks.values()) else 'FAIL'}

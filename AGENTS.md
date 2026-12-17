@@ -1,5 +1,7 @@
 # Agent operating instructions — Midnight Masks Studio
 
+For every new animated Short, follow docs/PERFORMANCE_STANDARD.md through the acting proof, physical contact, facial reaction, dialogue, decoded review and correction cycle. Adapt it to the new topic. A plain production title is enough. Use the original 3D workflow for complex stories. The historical graphic demos are optional references. For the latest Midnight Masks cut use ./make_performance.sh after install. For the original v1 release use ./make_midnight_masks.sh --final. Never publish another film without explicit authorization.
+
 You are working in an original, local 3D vertical-animation studio. It contains a complete, reproducible example: **Midnight Masks — City Bank Heist** (`projects/city-bank-heist/`). Your job is to preserve the working setup, make original films, and never silently change the constraints.
 
 ## 0. Read order
