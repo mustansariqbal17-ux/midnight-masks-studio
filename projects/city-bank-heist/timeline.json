@@ -1,0 +1,2025 @@
+{
+  "title": "Midnight Masks Crack Bank Vault, Skip Cash, Steal Deed",
+  "fps": 30,
+  "frames": 1629,
+  "seconds": 54.3,
+  "voice": "local Piper en_US-ljspeech-high",
+  "length_scale": 0.92,
+  "alignment": {
+    "matched_words": 139,
+    "script_words": 144
+  },
+  "shots": [
+    {
+      "index": 1,
+      "shot": "skyline",
+      "mood": "tense",
+      "line": "Midnight, City Bank, and four silent masks climb toward the vault.",
+      "line_start": 10,
+      "line_end": 143,
+      "line_frames": 133,
+      "start": 0,
+      "end": 145,
+      "frames": 145,
+      "words": [
+        {
+          "text": "Midnight,",
+          "frame": 0,
+          "line": 1
+        },
+        {
+          "text": "City",
+          "frame": 31,
+          "line": 1
+        },
+        {
+          "text": "Bank,",
+          "frame": 41,
+          "line": 1
+        },
+        {
+          "text": "and",
+          "frame": 64,
+          "line": 1
+        },
+        {
+          "text": "four",
+          "frame": 68,
+          "line": 1
+        },
+        {
+          "text": "silent",
+          "frame": 73,
+          "line": 1
+        },
+        {
+          "text": "masks",
+          "frame": 88,
+          "line": 1
+        },
+        {
+          "text": "climb",
+          "frame": 97,
+          "line": 1
+        },
+        {
+          "text": "toward",
+          "frame": 112,
+          "line": 1
+        },
+        {
+          "text": "the",
+          "frame": 125,
+          "line": 1
+        },
+        {
+          "text": "vault.",
+          "frame": 130,
+          "line": 1
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "shot": "approach",
+      "mood": "tense",
+      "line": "They enter like owners, pass the cameras, and never touch a dollar.",
+      "line_start": 150,
+      "line_end": 259,
+      "line_frames": 109,
+      "start": 145,
+      "end": 260,
+      "frames": 115,
+      "words": [
+        {
+          "text": "They",
+          "frame": 150,
+          "line": 2
+        },
+        {
+          "text": "enter",
+          "frame": 152,
+          "line": 2
+        },
+        {
+          "text": "like",
+          "frame": 161,
+          "line": 2
+        },
+        {
+          "text": "owners,",
+          "frame": 168,
+          "line": 2
+        },
+        {
+          "text": "pass",
+          "frame": 193,
+          "line": 2
+        },
+        {
+          "text": "the",
+          "frame": 197,
+          "line": 2
+        },
+        {
+          "text": "cameras,",
+          "frame": 205,
+          "line": 2
+        },
+        {
+          "text": "and",
+          "frame": 220,
+          "line": 2
+        },
+        {
+          "text": "never",
+          "frame": 226,
+          "line": 2
+        },
+        {
+          "text": "touch",
+          "frame": 232,
+          "line": 2
+        },
+        {
+          "text": "a",
+          "frame": 240,
+          "line": 2
+        },
+        {
+          "text": "dollar.",
+          "frame": 244,
+          "line": 2
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "shot": "vault_door",
+      "mood": "tense",
+      "line": "The vault door opens, and the crew walks past stacks of cash.",
+      "line_start": 265,
+      "line_end": 382,
+      "line_frames": 117,
+      "start": 260,
+      "end": 383,
+      "frames": 123,
+      "words": [
+        {
+          "text": "The",
+          "frame": 264,
+          "line": 3
+        },
+        {
+          "text": "vault",
+          "frame": 266,
+          "line": 3
+        },
+        {
+          "text": "door",
+          "frame": 274,
+          "line": 3
+        },
+        {
+          "text": "opens,",
+          "frame": 281,
+          "line": 3
+        },
+        {
+          "text": "and",
+          "frame": 306,
+          "line": 3
+        },
+        {
+          "text": "the",
+          "frame": 308,
+          "line": 3
+        },
+        {
+          "text": "crew",
+          "frame": 311,
+          "line": 3
+        },
+        {
+          "text": "walks",
+          "frame": 317,
+          "line": 3
+        },
+        {
+          "text": "past",
+          "frame": 326,
+          "line": 3
+        },
+        {
+          "text": "stacks",
+          "frame": 338,
+          "line": 3
+        },
+        {
+          "text": "of",
+          "frame": 349,
+          "line": 3
+        },
+        {
+          "text": "cash.",
+          "frame": 360,
+          "line": 3
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "shot": "vault_cash",
+      "mood": "sly",
+      "line": "They ignore the cash and head straight for safe-deposit box seven.",
+      "line_start": 388,
+      "line_end": 500,
+      "line_frames": 112,
+      "start": 383,
+      "end": 501,
+      "frames": 118,
+      "words": [
+        {
+          "text": "They",
+          "frame": 386,
+          "line": 4
+        },
+        {
+          "text": "ignore",
+          "frame": 391,
+          "line": 4
+        },
+        {
+          "text": "the",
+          "frame": 397,
+          "line": 4
+        },
+        {
+          "text": "cash",
+          "frame": 404,
+          "line": 4
+        },
+        {
+          "text": "and",
+          "frame": 412,
+          "line": 4
+        },
+        {
+          "text": "head",
+          "frame": 424,
+          "line": 4
+        },
+        {
+          "text": "straight",
+          "frame": 429,
+          "line": 4
+        },
+        {
+          "text": "for",
+          "frame": 440,
+          "line": 4
+        },
+        {
+          "text": "safe-deposit",
+          "frame": 450,
+          "line": 4
+        },
+        {
+          "text": "box",
+          "frame": 460,
+          "line": 4
+        },
+        {
+          "text": "seven.",
+          "frame": 468,
+          "line": 4
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "shot": "cash_skip",
+      "mood": "sly",
+      "line": "Every dollar stays untouched; you see, this crew wants something else.",
+      "line_start": 506,
+      "line_end": 658,
+      "line_frames": 152,
+      "start": 501,
+      "end": 661,
+      "frames": 160,
+      "words": [
+        {
+          "text": "Every",
+          "frame": 510,
+          "line": 5
+        },
+        {
+          "text": "dollar",
+          "frame": 512,
+          "line": 5
+        },
+        {
+          "text": "stays",
+          "frame": 521,
+          "line": 5
+        },
+        {
+          "text": "untouched;",
+          "frame": 534,
+          "line": 5
+        },
+        {
+          "text": "you",
+          "frame": 572,
+          "line": 5
+        },
+        {
+          "text": "see,",
+          "frame": 574,
+          "line": 5
+        },
+        {
+          "text": "this",
+          "frame": 595,
+          "line": 5
+        },
+        {
+          "text": "crew",
+          "frame": 601,
+          "line": 5
+        },
+        {
+          "text": "wants",
+          "frame": 611,
+          "line": 5
+        },
+        {
+          "text": "something",
+          "frame": 621,
+          "line": 5
+        },
+        {
+          "text": "else.",
+          "frame": 637,
+          "line": 5
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "shot": "box7",
+      "mood": "wonder",
+      "line": "Inside box seven waits one yellow deed, old, folded, and dangerous.",
+      "line_start": 666,
+      "line_end": 827,
+      "line_frames": 161,
+      "start": 661,
+      "end": 830,
+      "frames": 169,
+      "words": [
+        {
+          "text": "Inside",
+          "frame": 673,
+          "line": 6
+        },
+        {
+          "text": "box",
+          "frame": 675,
+          "line": 6
+        },
+        {
+          "text": "seven",
+          "frame": 688,
+          "line": 6
+        },
+        {
+          "text": "waits",
+          "frame": 703,
+          "line": 6
+        },
+        {
+          "text": "one",
+          "frame": 712,
+          "line": 6
+        },
+        {
+          "text": "yellow",
+          "frame": 721,
+          "line": 6
+        },
+        {
+          "text": "deed,",
+          "frame": 727,
+          "line": 6
+        },
+        {
+          "text": "old,",
+          "frame": 757,
+          "line": 6
+        },
+        {
+          "text": "folded,",
+          "frame": 775,
+          "line": 6
+        },
+        {
+          "text": "and",
+          "frame": 799,
+          "line": 6
+        },
+        {
+          "text": "dangerous.",
+          "frame": 801,
+          "line": 6
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "shot": "deed",
+      "mood": "wonder",
+      "line": "Wait, is that the original deed the bank president swore was lost?",
+      "line_start": 835,
+      "line_end": 952,
+      "line_frames": 117,
+      "start": 830,
+      "end": 955,
+      "frames": 125,
+      "words": [
+        {
+          "text": "Wait,",
+          "frame": 810,
+          "line": 7
+        },
+        {
+          "text": "is",
+          "frame": 852,
+          "line": 7
+        },
+        {
+          "text": "that",
+          "frame": 859,
+          "line": 7
+        },
+        {
+          "text": "the",
+          "frame": 863,
+          "line": 7
+        },
+        {
+          "text": "original",
+          "frame": 868,
+          "line": 7
+        },
+        {
+          "text": "deed",
+          "frame": 880,
+          "line": 7
+        },
+        {
+          "text": "the",
+          "frame": 886,
+          "line": 7
+        },
+        {
+          "text": "bank",
+          "frame": 892,
+          "line": 7
+        },
+        {
+          "text": "president",
+          "frame": 898,
+          "line": 7
+        },
+        {
+          "text": "swore",
+          "frame": 912,
+          "line": 7
+        },
+        {
+          "text": "was",
+          "frame": 922,
+          "line": 7
+        },
+        {
+          "text": "lost?",
+          "frame": 931,
+          "line": 7
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "shot": "flashback",
+      "mood": "tense",
+      "line": "He forges a signature, seizes the family bakery, and hides this inside his vault.",
+      "line_start": 960,
+      "line_end": 1107,
+      "line_frames": 147,
+      "start": 955,
+      "end": 1109,
+      "frames": 154,
+      "words": [
+        {
+          "text": "He",
+          "frame": 959,
+          "line": 8
+        },
+        {
+          "text": "forges",
+          "frame": 962,
+          "line": 8
+        },
+        {
+          "text": "a",
+          "frame": 975,
+          "line": 8
+        },
+        {
+          "text": "signature,",
+          "frame": 981,
+          "line": 8
+        },
+        {
+          "text": "seizes",
+          "frame": 1003,
+          "line": 8
+        },
+        {
+          "text": "the",
+          "frame": 1016,
+          "line": 8
+        },
+        {
+          "text": "family",
+          "frame": 1021,
+          "line": 8
+        },
+        {
+          "text": "bakery,",
+          "frame": 1031,
+          "line": 8
+        },
+        {
+          "text": "and",
+          "frame": 1056,
+          "line": 8
+        },
+        {
+          "text": "hides",
+          "frame": 1058,
+          "line": 8
+        },
+        {
+          "text": "this",
+          "frame": 1065,
+          "line": 8
+        },
+        {
+          "text": "inside",
+          "frame": 1073,
+          "line": 8
+        },
+        {
+          "text": "his",
+          "frame": 1079,
+          "line": 8
+        },
+        {
+          "text": "vault.",
+          "frame": 1092,
+          "line": 8
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "shot": "forged_mark",
+      "mood": "sly",
+      "line": "The forgery sits there, but the bank's own seal makes it official.",
+      "line_start": 1114,
+      "line_end": 1215,
+      "line_frames": 101,
+      "start": 1109,
+      "end": 1217,
+      "frames": 108,
+      "words": [
+        {
+          "text": "The",
+          "frame": 1114,
+          "line": 9
+        },
+        {
+          "text": "forgery",
+          "frame": 1116,
+          "line": 9
+        },
+        {
+          "text": "sits",
+          "frame": 1127,
+          "line": 9
+        },
+        {
+          "text": "there,",
+          "frame": 1135,
+          "line": 9
+        },
+        {
+          "text": "but",
+          "frame": 1152,
+          "line": 9
+        },
+        {
+          "text": "the",
+          "frame": 1156,
+          "line": 9
+        },
+        {
+          "text": "bank's",
+          "frame": 1159,
+          "line": 9
+        },
+        {
+          "text": "own",
+          "frame": 1169,
+          "line": 9
+        },
+        {
+          "text": "seal",
+          "frame": 1173,
+          "line": 9
+        },
+        {
+          "text": "makes",
+          "frame": 1182,
+          "line": 9
+        },
+        {
+          "text": "it",
+          "frame": 1190,
+          "line": 9
+        },
+        {
+          "text": "official.",
+          "frame": 1198,
+          "line": 9
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "shot": "stamp",
+      "mood": "resolve",
+      "line": "So they stamp the deed with the bank's seal and leave every dollar.",
+      "line_start": 1222,
+      "line_end": 1334,
+      "line_frames": 112,
+      "start": 1217,
+      "end": 1336,
+      "frames": 119,
+      "words": [
+        {
+          "text": "So",
+          "frame": 1223,
+          "line": 10
+        },
+        {
+          "text": "they",
+          "frame": 1227,
+          "line": 10
+        },
+        {
+          "text": "stamp",
+          "frame": 1232,
+          "line": 10
+        },
+        {
+          "text": "the",
+          "frame": 1238,
+          "line": 10
+        },
+        {
+          "text": "deed",
+          "frame": 1249,
+          "line": 10
+        },
+        {
+          "text": "with",
+          "frame": 1255,
+          "line": 10
+        },
+        {
+          "text": "the",
+          "frame": 1263,
+          "line": 10
+        },
+        {
+          "text": "bank's",
+          "frame": 1268,
+          "line": 10
+        },
+        {
+          "text": "seal",
+          "frame": 1279,
+          "line": 10
+        },
+        {
+          "text": "and",
+          "frame": 1290,
+          "line": 10
+        },
+        {
+          "text": "leave",
+          "frame": 1299,
+          "line": 10
+        },
+        {
+          "text": "every",
+          "frame": 1306,
+          "line": 10
+        },
+        {
+          "text": "dollar.",
+          "frame": 1317,
+          "line": 10
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "shot": "sunrise",
+      "mood": "joy",
+      "line": "By sunrise, the deed reads valid, and the bank becomes the family bakery.",
+      "line_start": 1341,
+      "line_end": 1480,
+      "line_frames": 139,
+      "start": 1336,
+      "end": 1484,
+      "frames": 148,
+      "words": [
+        {
+          "text": "By",
+          "frame": 1342,
+          "line": 11
+        },
+        {
+          "text": "sunrise,",
+          "frame": 1344,
+          "line": 11
+        },
+        {
+          "text": "the",
+          "frame": 1372,
+          "line": 11
+        },
+        {
+          "text": "deed",
+          "frame": 1377,
+          "line": 11
+        },
+        {
+          "text": "reads",
+          "frame": 1381,
+          "line": 11
+        },
+        {
+          "text": "valid,",
+          "frame": 1393,
+          "line": 11
+        },
+        {
+          "text": "and",
+          "frame": 1420,
+          "line": 11
+        },
+        {
+          "text": "the",
+          "frame": 1422,
+          "line": 11
+        },
+        {
+          "text": "bank",
+          "frame": 1425,
+          "line": 11
+        },
+        {
+          "text": "becomes",
+          "frame": 1430,
+          "line": 11
+        },
+        {
+          "text": "the",
+          "frame": 1442,
+          "line": 11
+        },
+        {
+          "text": "family",
+          "frame": 1450,
+          "line": 11
+        },
+        {
+          "text": "bakery.",
+          "frame": 1459,
+          "line": 11
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "shot": "bakery",
+      "mood": "joy",
+      "line": "The masks walk out as owners, and the bakery opens for business.",
+      "line_start": 1489,
+      "line_end": 1599,
+      "line_frames": 110,
+      "start": 1484,
+      "end": 1629,
+      "frames": 145,
+      "words": [
+        {
+          "text": "The",
+          "frame": 1489,
+          "line": 12
+        },
+        {
+          "text": "masks",
+          "frame": 1491,
+          "line": 12
+        },
+        {
+          "text": "walk",
+          "frame": 1496,
+          "line": 12
+        },
+        {
+          "text": "out",
+          "frame": 1508,
+          "line": 12
+        },
+        {
+          "text": "as",
+          "frame": 1517,
+          "line": 12
+        },
+        {
+          "text": "owners,",
+          "frame": 1521,
+          "line": 12
+        },
+        {
+          "text": "and",
+          "frame": 1529,
+          "line": 12
+        },
+        {
+          "text": "the",
+          "frame": 1545,
+          "line": 12
+        },
+        {
+          "text": "bakery",
+          "frame": 1547,
+          "line": 12
+        },
+        {
+          "text": "opens",
+          "frame": 1558,
+          "line": 12
+        },
+        {
+          "text": "for",
+          "frame": 1570,
+          "line": 12
+        },
+        {
+          "text": "business.",
+          "frame": 1578,
+          "line": 12
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "text": "MIDNIGHT",
+      "start": 0,
+      "line": 1,
+      "nwords": 1,
+      "end": 29
+    },
+    {
+      "text": "CITY BANK",
+      "start": 29,
+      "line": 1,
+      "nwords": 2,
+      "end": 62
+    },
+    {
+      "text": "AND FOUR SILENT",
+      "start": 62,
+      "line": 1,
+      "nwords": 3,
+      "end": 86
+    },
+    {
+      "text": "MASKS CLIMB TOWARD",
+      "start": 86,
+      "line": 1,
+      "nwords": 3,
+      "end": 123
+    },
+    {
+      "text": "THE VAULT",
+      "start": 123,
+      "line": 1,
+      "nwords": 2,
+      "end": 145
+    },
+    {
+      "text": "THEY ENTER LIKE",
+      "start": 148,
+      "line": 2,
+      "nwords": 3,
+      "end": 166
+    },
+    {
+      "text": "OWNERS",
+      "start": 166,
+      "line": 2,
+      "nwords": 1,
+      "end": 191
+    },
+    {
+      "text": "PASS THE CAMERAS",
+      "start": 191,
+      "line": 2,
+      "nwords": 3,
+      "end": 218
+    },
+    {
+      "text": "AND NEVER TOUCH",
+      "start": 218,
+      "line": 2,
+      "nwords": 3,
+      "end": 238
+    },
+    {
+      "text": "A DOLLAR",
+      "start": 238,
+      "line": 2,
+      "nwords": 2,
+      "end": 261
+    },
+    {
+      "text": "THE VAULT DOOR",
+      "start": 262,
+      "line": 3,
+      "nwords": 3,
+      "end": 279
+    },
+    {
+      "text": "OPENS, AND THE",
+      "start": 279,
+      "line": 3,
+      "nwords": 3,
+      "end": 309
+    },
+    {
+      "text": "CREW WALKS PAST",
+      "start": 309,
+      "line": 3,
+      "nwords": 3,
+      "end": 336
+    },
+    {
+      "text": "STACKS OF CASH",
+      "start": 336,
+      "line": 3,
+      "nwords": 3,
+      "end": 384
+    },
+    {
+      "text": "THEY IGNORE THE",
+      "start": 384,
+      "line": 4,
+      "nwords": 3,
+      "end": 402
+    },
+    {
+      "text": "CASH AND HEAD",
+      "start": 402,
+      "line": 4,
+      "nwords": 3,
+      "end": 427
+    },
+    {
+      "text": "STRAIGHT FOR",
+      "start": 427,
+      "line": 4,
+      "nwords": 2,
+      "end": 448
+    },
+    {
+      "text": "SAFE-DEPOSIT BOX",
+      "start": 448,
+      "line": 4,
+      "nwords": 2,
+      "end": 466
+    },
+    {
+      "text": "SEVEN",
+      "start": 466,
+      "line": 4,
+      "nwords": 1,
+      "end": 502
+    },
+    {
+      "text": "EVERY DOLLAR STAYS",
+      "start": 508,
+      "line": 5,
+      "nwords": 3,
+      "end": 532
+    },
+    {
+      "text": "UNTOUCHED",
+      "start": 532,
+      "line": 5,
+      "nwords": 1,
+      "end": 570
+    },
+    {
+      "text": "YOU SEE",
+      "start": 570,
+      "line": 5,
+      "nwords": 2,
+      "end": 593
+    },
+    {
+      "text": "THIS CREW WANTS",
+      "start": 593,
+      "line": 5,
+      "nwords": 3,
+      "end": 619
+    },
+    {
+      "text": "SOMETHING ELSE",
+      "start": 619,
+      "line": 5,
+      "nwords": 2,
+      "end": 660
+    },
+    {
+      "text": "INSIDE BOX SEVEN",
+      "start": 671,
+      "line": 6,
+      "nwords": 3,
+      "end": 701
+    },
+    {
+      "text": "WAITS ONE YELLOW",
+      "start": 701,
+      "line": 6,
+      "nwords": 3,
+      "end": 725
+    },
+    {
+      "text": "DEED, OLD",
+      "start": 725,
+      "line": 6,
+      "nwords": 2,
+      "end": 773
+    },
+    {
+      "text": "FOLDED",
+      "start": 773,
+      "line": 6,
+      "nwords": 1,
+      "end": 797
+    },
+    {
+      "text": "AND DANGEROUS",
+      "start": 797,
+      "line": 6,
+      "nwords": 2,
+      "end": 829
+    },
+    {
+      "text": "WAIT, IS THAT",
+      "start": 830,
+      "line": 7,
+      "nwords": 3,
+      "end": 861
+    },
+    {
+      "text": "THE ORIGINAL DEED",
+      "start": 861,
+      "line": 7,
+      "nwords": 3,
+      "end": 884
+    },
+    {
+      "text": "THE BANK PRESIDENT",
+      "start": 884,
+      "line": 7,
+      "nwords": 3,
+      "end": 910
+    },
+    {
+      "text": "SWORE WAS LOST?",
+      "start": 910,
+      "line": 7,
+      "nwords": 3,
+      "end": 954
+    },
+    {
+      "text": "HE FORGES A",
+      "start": 957,
+      "line": 8,
+      "nwords": 3,
+      "end": 979
+    },
+    {
+      "text": "SIGNATURE",
+      "start": 979,
+      "line": 8,
+      "nwords": 1,
+      "end": 1001
+    },
+    {
+      "text": "SEIZES THE FAMILY",
+      "start": 1001,
+      "line": 8,
+      "nwords": 3,
+      "end": 1029
+    },
+    {
+      "text": "BAKERY",
+      "start": 1029,
+      "line": 8,
+      "nwords": 1,
+      "end": 1054
+    },
+    {
+      "text": "AND HIDES THIS",
+      "start": 1054,
+      "line": 8,
+      "nwords": 3,
+      "end": 1071
+    },
+    {
+      "text": "INSIDE HIS VAULT",
+      "start": 1071,
+      "line": 8,
+      "nwords": 3,
+      "end": 1109
+    },
+    {
+      "text": "THE FORGERY SITS",
+      "start": 1112,
+      "line": 9,
+      "nwords": 3,
+      "end": 1133
+    },
+    {
+      "text": "THERE, BUT THE",
+      "start": 1133,
+      "line": 9,
+      "nwords": 3,
+      "end": 1157
+    },
+    {
+      "text": "BANK'S OWN SEAL",
+      "start": 1157,
+      "line": 9,
+      "nwords": 3,
+      "end": 1180
+    },
+    {
+      "text": "MAKES IT OFFICIAL",
+      "start": 1180,
+      "line": 9,
+      "nwords": 3,
+      "end": 1217
+    },
+    {
+      "text": "SO THEY STAMP",
+      "start": 1221,
+      "line": 10,
+      "nwords": 3,
+      "end": 1236
+    },
+    {
+      "text": "THE DEED WITH",
+      "start": 1236,
+      "line": 10,
+      "nwords": 3,
+      "end": 1261
+    },
+    {
+      "text": "THE BANK'S SEAL",
+      "start": 1261,
+      "line": 10,
+      "nwords": 3,
+      "end": 1288
+    },
+    {
+      "text": "AND LEAVE EVERY",
+      "start": 1288,
+      "line": 10,
+      "nwords": 3,
+      "end": 1315
+    },
+    {
+      "text": "DOLLAR",
+      "start": 1315,
+      "line": 10,
+      "nwords": 1,
+      "end": 1336
+    },
+    {
+      "text": "BY SUNRISE",
+      "start": 1340,
+      "line": 11,
+      "nwords": 2,
+      "end": 1370
+    },
+    {
+      "text": "THE DEED READS",
+      "start": 1370,
+      "line": 11,
+      "nwords": 3,
+      "end": 1391
+    },
+    {
+      "text": "VALID, AND THE",
+      "start": 1391,
+      "line": 11,
+      "nwords": 3,
+      "end": 1423
+    },
+    {
+      "text": "BANK BECOMES THE",
+      "start": 1423,
+      "line": 11,
+      "nwords": 3,
+      "end": 1448
+    },
+    {
+      "text": "FAMILY BAKERY",
+      "start": 1448,
+      "line": 11,
+      "nwords": 2,
+      "end": 1482
+    },
+    {
+      "text": "THE MASKS WALK",
+      "start": 1487,
+      "line": 12,
+      "nwords": 3,
+      "end": 1506
+    },
+    {
+      "text": "OUT AS OWNERS",
+      "start": 1506,
+      "line": 12,
+      "nwords": 3,
+      "end": 1527
+    },
+    {
+      "text": "AND THE BAKERY",
+      "start": 1527,
+      "line": 12,
+      "nwords": 3,
+      "end": 1556
+    },
+    {
+      "text": "OPENS FOR BUSINESS",
+      "start": 1556,
+      "line": 12,
+      "nwords": 3,
+      "end": 1601
+    }
+  ],
+  "words": [
+    {
+      "text": "Midnight,",
+      "frame": 0,
+      "line": 1
+    },
+    {
+      "text": "City",
+      "frame": 31,
+      "line": 1
+    },
+    {
+      "text": "Bank,",
+      "frame": 41,
+      "line": 1
+    },
+    {
+      "text": "and",
+      "frame": 64,
+      "line": 1
+    },
+    {
+      "text": "four",
+      "frame": 68,
+      "line": 1
+    },
+    {
+      "text": "silent",
+      "frame": 73,
+      "line": 1
+    },
+    {
+      "text": "masks",
+      "frame": 88,
+      "line": 1
+    },
+    {
+      "text": "climb",
+      "frame": 97,
+      "line": 1
+    },
+    {
+      "text": "toward",
+      "frame": 112,
+      "line": 1
+    },
+    {
+      "text": "the",
+      "frame": 125,
+      "line": 1
+    },
+    {
+      "text": "vault.",
+      "frame": 130,
+      "line": 1
+    },
+    {
+      "text": "They",
+      "frame": 150,
+      "line": 2
+    },
+    {
+      "text": "enter",
+      "frame": 152,
+      "line": 2
+    },
+    {
+      "text": "like",
+      "frame": 161,
+      "line": 2
+    },
+    {
+      "text": "owners,",
+      "frame": 168,
+      "line": 2
+    },
+    {
+      "text": "pass",
+      "frame": 193,
+      "line": 2
+    },
+    {
+      "text": "the",
+      "frame": 197,
+      "line": 2
+    },
+    {
+      "text": "cameras,",
+      "frame": 205,
+      "line": 2
+    },
+    {
+      "text": "and",
+      "frame": 220,
+      "line": 2
+    },
+    {
+      "text": "never",
+      "frame": 226,
+      "line": 2
+    },
+    {
+      "text": "touch",
+      "frame": 232,
+      "line": 2
+    },
+    {
+      "text": "a",
+      "frame": 240,
+      "line": 2
+    },
+    {
+      "text": "dollar.",
+      "frame": 244,
+      "line": 2
+    },
+    {
+      "text": "The",
+      "frame": 264,
+      "line": 3
+    },
+    {
+      "text": "vault",
+      "frame": 266,
+      "line": 3
+    },
+    {
+      "text": "door",
+      "frame": 274,
+      "line": 3
+    },
+    {
+      "text": "opens,",
+      "frame": 281,
+      "line": 3
+    },
+    {
+      "text": "and",
+      "frame": 306,
+      "line": 3
+    },
+    {
+      "text": "the",
+      "frame": 308,
+      "line": 3
+    },
+    {
+      "text": "crew",
+      "frame": 311,
+      "line": 3
+    },
+    {
+      "text": "walks",
+      "frame": 317,
+      "line": 3
+    },
+    {
+      "text": "past",
+      "frame": 326,
+      "line": 3
+    },
+    {
+      "text": "stacks",
+      "frame": 338,
+      "line": 3
+    },
+    {
+      "text": "of",
+      "frame": 349,
+      "line": 3
+    },
+    {
+      "text": "cash.",
+      "frame": 360,
+      "line": 3
+    },
+    {
+      "text": "They",
+      "frame": 386,
+      "line": 4
+    },
+    {
+      "text": "ignore",
+      "frame": 391,
+      "line": 4
+    },
+    {
+      "text": "the",
+      "frame": 397,
+      "line": 4
+    },
+    {
+      "text": "cash",
+      "frame": 404,
+      "line": 4
+    },
+    {
+      "text": "and",
+      "frame": 412,
+      "line": 4
+    },
+    {
+      "text": "head",
+      "frame": 424,
+      "line": 4
+    },
+    {
+      "text": "straight",
+      "frame": 429,
+      "line": 4
+    },
+    {
+      "text": "for",
+      "frame": 440,
+      "line": 4
+    },
+    {
+      "text": "safe-deposit",
+      "frame": 450,
+      "line": 4
+    },
+    {
+      "text": "box",
+      "frame": 460,
+      "line": 4
+    },
+    {
+      "text": "seven.",
+      "frame": 468,
+      "line": 4
+    },
+    {
+      "text": "Every",
+      "frame": 510,
+      "line": 5
+    },
+    {
+      "text": "dollar",
+      "frame": 512,
+      "line": 5
+    },
+    {
+      "text": "stays",
+      "frame": 521,
+      "line": 5
+    },
+    {
+      "text": "untouched;",
+      "frame": 534,
+      "line": 5
+    },
+    {
+      "text": "you",
+      "frame": 572,
+      "line": 5
+    },
+    {
+      "text": "see,",
+      "frame": 574,
+      "line": 5
+    },
+    {
+      "text": "this",
+      "frame": 595,
+      "line": 5
+    },
+    {
+      "text": "crew",
+      "frame": 601,
+      "line": 5
+    },
+    {
+      "text": "wants",
+      "frame": 611,
+      "line": 5
+    },
+    {
+      "text": "something",
+      "frame": 621,
+      "line": 5
+    },
+    {
+      "text": "else.",
+      "frame": 637,
+      "line": 5
+    },
+    {
+      "text": "Inside",
+      "frame": 673,
+      "line": 6
+    },
+    {
+      "text": "box",
+      "frame": 675,
+      "line": 6
+    },
+    {
+      "text": "seven",
+      "frame": 688,
+      "line": 6
+    },
+    {
+      "text": "waits",
+      "frame": 703,
+      "line": 6
+    },
+    {
+      "text": "one",
+      "frame": 712,
+      "line": 6
+    },
+    {
+      "text": "yellow",
+      "frame": 721,
+      "line": 6
+    },
+    {
+      "text": "deed,",
+      "frame": 727,
+      "line": 6
+    },
+    {
+      "text": "old,",
+      "frame": 757,
+      "line": 6
+    },
+    {
+      "text": "folded,",
+      "frame": 775,
+      "line": 6
+    },
+    {
+      "text": "and",
+      "frame": 799,
+      "line": 6
+    },
+    {
+      "text": "dangerous.",
+      "frame": 801,
+      "line": 6
+    },
+    {
+      "text": "Wait,",
+      "frame": 810,
+      "line": 7
+    },
+    {
+      "text": "is",
+      "frame": 852,
+      "line": 7
+    },
+    {
+      "text": "that",
+      "frame": 859,
+      "line": 7
+    },
+    {
+      "text": "the",
+      "frame": 863,
+      "line": 7
+    },
+    {
+      "text": "original",
+      "frame": 868,
+      "line": 7
+    },
+    {
+      "text": "deed",
+      "frame": 880,
+      "line": 7
+    },
+    {
+      "text": "the",
+      "frame": 886,
+      "line": 7
+    },
+    {
+      "text": "bank",
+      "frame": 892,
+      "line": 7
+    },
+    {
+      "text": "president",
+      "frame": 898,
+      "line": 7
+    },
+    {
+      "text": "swore",
+      "frame": 912,
+      "line": 7
+    },
+    {
+      "text": "was",
+      "frame": 922,
+      "line": 7
+    },
+    {
+      "text": "lost?",
+      "frame": 931,
+      "line": 7
+    },
+    {
+      "text": "He",
+      "frame": 959,
+      "line": 8
+    },
+    {
+      "text": "forges",
+      "frame": 962,
+      "line": 8
+    },
+    {
+      "text": "a",
+      "frame": 975,
+      "line": 8
+    },
+    {
+      "text": "signature,",
+      "frame": 981,
+      "line": 8
+    },
+    {
+      "text": "seizes",
+      "frame": 1003,
+      "line": 8
+    },
+    {
+      "text": "the",
+      "frame": 1016,
+      "line": 8
+    },
+    {
+      "text": "family",
+      "frame": 1021,
+      "line": 8
+    },
+    {
+      "text": "bakery,",
+      "frame": 1031,
+      "line": 8
+    },
+    {
+      "text": "and",
+      "frame": 1056,
+      "line": 8
+    },
+    {
+      "text": "hides",
+      "frame": 1058,
+      "line": 8
+    },
+    {
+      "text": "this",
+      "frame": 1065,
+      "line": 8
+    },
+    {
+      "text": "inside",
+      "frame": 1073,
+      "line": 8
+    },
+    {
+      "text": "his",
+      "frame": 1079,
+      "line": 8
+    },
+    {
+      "text": "vault.",
+      "frame": 1092,
+      "line": 8
+    },
+    {
+      "text": "The",
+      "frame": 1114,
+      "line": 9
+    },
+    {
+      "text": "forgery",
+      "frame": 1116,
+      "line": 9
+    },
+    {
+      "text": "sits",
+      "frame": 1127,
+      "line": 9
+    },
+    {
+      "text": "there,",
+      "frame": 1135,
+      "line": 9
+    },
+    {
+      "text": "but",
+      "frame": 1152,
+      "line": 9
+    },
+    {
+      "text": "the",
+      "frame": 1156,
+      "line": 9
+    },
+    {
+      "text": "bank's",
+      "frame": 1159,
+      "line": 9
+    },
+    {
+      "text": "own",
+      "frame": 1169,
+      "line": 9
+    },
+    {
+      "text": "seal",
+      "frame": 1173,
+      "line": 9
+    },
+    {
+      "text": "makes",
+      "frame": 1182,
+      "line": 9
+    },
+    {
+      "text": "it",
+      "frame": 1190,
+      "line": 9
+    },
+    {
+      "text": "official.",
+      "frame": 1198,
+      "line": 9
+    },
+    {
+      "text": "So",
+      "frame": 1223,
+      "line": 10
+    },
+    {
+      "text": "they",
+      "frame": 1227,
+      "line": 10
+    },
+    {
+      "text": "stamp",
+      "frame": 1232,
+      "line": 10
+    },
+    {
+      "text": "the",
+      "frame": 1238,
+      "line": 10
+    },
+    {
+      "text": "deed",
+      "frame": 1249,
+      "line": 10
+    },
+    {
+      "text": "with",
+      "frame": 1255,
+      "line": 10
+    },
+    {
+      "text": "the",
+      "frame": 1263,
+      "line": 10
+    },
+    {
+      "text": "bank's",
+      "frame": 1268,
+      "line": 10
+    },
+    {
+      "text": "seal",
+      "frame": 1279,
+      "line": 10
+    },
+    {
+      "text": "and",
+      "frame": 1290,
+      "line": 10
+    },
+    {
+      "text": "leave",
+      "frame": 1299,
+      "line": 10
+    },
+    {
+      "text": "every",
+      "frame": 1306,
+      "line": 10
+    },
+    {
+      "text": "dollar.",
+      "frame": 1317,
+      "line": 10
+    },
+    {
+      "text": "By",
+      "frame": 1342,
+      "line": 11
+    },
+    {
+      "text": "sunrise,",
+      "frame": 1344,
+      "line": 11
+    },
+    {
+      "text": "the",
+      "frame": 1372,
+      "line": 11
+    },
+    {
+      "text": "deed",
+      "frame": 1377,
+      "line": 11
+    },
+    {
+      "text": "reads",
+      "frame": 1381,
+      "line": 11
+    },
+    {
+      "text": "valid,",
+      "frame": 1393,
+      "line": 11
+    },
+    {
+      "text": "and",
+      "frame": 1420,
+      "line": 11
+    },
+    {
+      "text": "the",
+      "frame": 1422,
+      "line": 11
+    },
+    {
+      "text": "bank",
+      "frame": 1425,
+      "line": 11
+    },
+    {
+      "text": "becomes",
+      "frame": 1430,
+      "line": 11
+    },
+    {
+      "text": "the",
+      "frame": 1442,
+      "line": 11
+    },
+    {
+      "text": "family",
+      "frame": 1450,
+      "line": 11
+    },
+    {
+      "text": "bakery.",
+      "frame": 1459,
+      "line": 11
+    },
+    {
+      "text": "The",
+      "frame": 1489,
+      "line": 12
+    },
+    {
+      "text": "masks",
+      "frame": 1491,
+      "line": 12
+    },
+    {
+      "text": "walk",
+      "frame": 1496,
+      "line": 12
+    },
+    {
+      "text": "out",
+      "frame": 1508,
+      "line": 12
+    },
+    {
+      "text": "as",
+      "frame": 1517,
+      "line": 12
+    },
+    {
+      "text": "owners,",
+      "frame": 1521,
+      "line": 12
+    },
+    {
+      "text": "and",
+      "frame": 1529,
+      "line": 12
+    },
+    {
+      "text": "the",
+      "frame": 1545,
+      "line": 12
+    },
+    {
+      "text": "bakery",
+      "frame": 1547,
+      "line": 12
+    },
+    {
+      "text": "opens",
+      "frame": 1558,
+      "line": 12
+    },
+    {
+      "text": "for",
+      "frame": 1570,
+      "line": 12
+    },
+    {
+      "text": "business.",
+      "frame": 1578,
+      "line": 12
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+In the REA animation workspace only, a bare footrace title requests a complete narrated 40–60 second animated Short. Immediately run ./studio/race "exact title" from the repository root and review according to studio/RACE.md. Use only DeepSeek V4.1 Flash 1214 Max.
+
+# One-brief studio
+
+In this studio a bare coastal story title requests a complete 40–60 second animated Short. Immediately run ./studio/film "exact title" from the repository root and follow studio/COAST.md for review. Use only DeepSeek V4.1 Flash 1214 Max. This route supersedes old demo and paperwork directions for supported stories.
+
+Use the repository root as the root. For a request to make a video, take the owner's subject and preferences as the entire brief. Choose sensible original details and continue through a checked local export. Keep preview, audit and writing requests within their stated scope. Do not publish, spend money or touch other projects. Keep DeepSeek V4.1 Flash 1214 Max. Never change the configured model to escape an error.
+
+## Choose the production route once
+
+For a five-second wordless toss, bounce and catch, bonk or escape with a ball, planet, star or melon on a court, in a park, at dusk, or in a workshop or kitchen, first use ./studio/direct fresh_slug "the actual original creative brief" from the repair root. This calls the user's configured local DeepSeek Max gateway through a small Claude Code CLI request, then renders and verifies locally. Use --preview for preview-only. No other model. Review master/qa/phone.jpg and master/locked.png, check cue timing and save the review. If changes are needed edit scene.json and run studio/run for preview then final. Re-running the original command with identical slug and brief reuses that edited file. Keep each episode distinct. This acceleration applies only to the supported action. For another subject or unavailable CLI, choose one of the routes below without asking the owner to repeat anything.
+
+- Graphic gag or mechanism with a front-facing athlete or presenter, one flying, bouncing or held prop, and a compatible set, read studio/QUICK.md. Direct a fresh JSON scene and execute studio/run. This route includes its own review workflow. Do not load long-form manuals or rebuild the renderer. Inspect reference metadata with studio/shortlist.py when useful. Use the archive to guide timing, never to source media. Do not claim multi-angle photography from zooms.
+- New asset or setting for an otherwise suitable graphic film, create the smallest original addition in a versioned copy of the rig, inspect a still, then test contact before continuing. Preserve prior scenes and renderer versions. Never force a topic into an unrelated available prop.
+- Multi-location, multi-character, walk cycles, 3D, true camera changes, technical or factual films, use studio/SHORTS_MASTER.md and studio/V2_METHOD.md in stages. Do not reduce the requested story to a generic gag. Start a fresh episode with studio/episode.py, make the most difficult five seconds first, and use the audit gates. Only read the relevant chapter at each stage. Keep a short progress record on disk.
+- All routes use original work. If no length is given, match the story. An ordinary gag may be 5–12 seconds, while a developed narrated story may need 40–65. Respect explicit narration and sound requests. Never reuse the old test stories as new assignments.
+
+## Complete without needing follow-up instructions
+
+One step at a time, save the first valid editable scene or script before extended refinement. Reuse existing files across turns. Do not dump transcripts, whole logs or all reference frames into context. If a generation fails before producing a file, break it into a single small asset or track before retrying. If a command reports a validation error, correct the indicated inputs and retry. Check the actual image and sound evidence. If a scene has already passed, use its cached render. Keep old revisions. Finish the requested scope in the same session. Report the video link, reviewed frames, remaining imperfections and any checks not performed. Never declare quality parity from numerical checks.
+
+## Handoff
+
+After reviewing a single graphic master, save PREVIEW_REVIEW.md in its project with timecodes, visible causes, sound checks, corrections and limitations. Run .venv/bin/python studio/deliver.py projects/slug and return the resulting local links. Never send reference files, environment settings, tokens or credentials. For repeated production retain scene.json and any direction.json. Availability of the quick model route requires the existing desktop gateway on this Mac. Only send a short public creative brief to that configured provider. Do not pass confidential source data or other projects. If the model times out use the existing rig and QUICK.md from the same session. Do not automatically retry a long request more than once.
+
+For effects, use .venv/bin/python studio/audit_cues.py projects/slug/master. It checks decoded signal near planned sound times and cannot identify what you hear. Distinguish measured signal from listening. Full-size export must match preview timing. Never infer a new asset or scene is approved by a previous project's checks.

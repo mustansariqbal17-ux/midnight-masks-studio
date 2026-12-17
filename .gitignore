@@ -1,0 +1,26 @@
+# Local install and secrets
+.venv/
+config.env
+.env
+.env.*
+models/
+tools/blender/
+*.dmg
+*.tar.xz
+
+# Large/rebuildable render artefacts (the repo keeps only the finished assets and QA)
+projects/city-bank-heist/renders/
+projects/city-bank-heist/renders_preview/
+projects/city-bank-heist/logs/
+projects/city-bank-heist/deliverables/
+projects/city-bank-heist/*.blend1
+projects/city-bank-heist/master/*.mp4
+projects/city-bank-heist/master/film.mp4
+projects/city-bank-heist/master/silent.mp4
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+__pycache__/
+*.py[cod]

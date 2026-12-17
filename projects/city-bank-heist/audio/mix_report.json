@@ -1,0 +1,11 @@
+{
+  "seconds": 54.3,
+  "voice_active_rms_dbfs": -17.01,
+  "music_rms_dbfs": -34.74,
+  "sfx_rms_dbfs": -34.6,
+  "sfx_peak_dbfs": -6.9,
+  "ambience_rms_dbfs": -37.92,
+  "premaster_peak_dbfs": -0.07,
+  "bed_gap_music_db": 17.73,
+  "caption_cards": 57
+}

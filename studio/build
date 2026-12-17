@@ -1,0 +1,9 @@
+#!/bin/sh
+# Complete local graphic render with the same checks as a staged build.
+set -eu
+STUDIO="$(cd "$(dirname "$0")" && pwd)"
+if [ "$#" -eq 2 ] && [ "$2" = "." ]; then set -- "$1"; fi
+[ "$#" -eq 1 ] || { echo 'Usage: studio/build projects/slug/scene.json' >&2; exit 2; }
+"$STUDIO/run" "$1"
+"$STUDIO/run" "$1" --final
+"$STUDIO/../.venv/bin/python" "$STUDIO/audit_cues.py" "$(dirname "$1")/master"

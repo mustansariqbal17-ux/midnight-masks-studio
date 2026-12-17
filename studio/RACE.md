@@ -1,0 +1,5 @@
+# Stadium animation
+
+In the REA studio a bare title about running or a footrace is a production brief. Run ./studio/race "exact title" once from the repository root. Allow ten minutes. Use the configured DeepSeek V4.1 Flash 1214 Max director. The project folder uses the lowercased title separated by hyphens. Read story.json and qa/metrics.json and inspect qa/phone.jpg and qa/actions.jpg. Report honestly what passed and what is visually unresolved. Do not publish. Keep all reference scripts and images private. Never substitute a race for an unrelated subject.
+
+The stadium library supports two competitors on a hurdles track. Choose original stakes and narration. Check the blue runner against the fallen hurdle, the red runner's reaction, hand grip and foot contact. Look at the initial state, anticipation, contact and follow-through. Distinguish camera movement and captions from actual acting. Diagnose any mismatch against the saved script before rerendering. Do not repeatedly extract whole videos. Use the cached master when unchanged. The full project manual covers new sports, rigs and locations.

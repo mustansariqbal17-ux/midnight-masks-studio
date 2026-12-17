@@ -1,0 +1,147 @@
+# COMPLETE CHANNEL PATTERN PLAYBOOK — @RicksClips3000 (updated 2026-12-16)
+
+**What this file is:** the updated master list of *everything* that makes a Ricks Clips video work — method, style, script, 2D/3D, animation, maps/diagrams, locations/buildings, voice-over, characters, subtitles, video quality and the rest — with the measured numbers, the evidence file for each claim, and how to reproduce it with **original** stories, characters and assets in this pipeline.
+
+**Snapshot & refresh (2026-12-16 09:51 UTC):** the public Shorts tab was re-pulled with yt-dlp (`raw/refresh_2026-12-16/shorts_flat_2026-12-16.jsonl`): **152 Shorts, identical IDs and order** to the 2026-12-15 snapshot (`raw/channel_shorts.jsonl`) — **no new uploads** since 2026-12-07. Channel blurb now recorded: *"Hey I'm Rick! Just a regular guy who loves doing voiceovers."* (`raw/refresh_2026-12-16/channel_root_2026-12-16.json`). Nothing else on the public channel changed.
+
+**Deep-dive companion (2026-12-16, rev 6):** `DEEP_FORENSIC_TOOLCHAIN_REPORT.md` — forensic tool/AI-model assessment, new cadence/hook/voice/container measurements, public-source check, and the complete "tools, AI models, settings you need" guide (free local stack vs AI-assisted route). Script addendum from that pass: double-quoted dialogue appears in **0/25** sampled E3 transcripts; "you see" in 21/25; "wait" in 5/25; hook starts with "He" in 12/25; cadence settled near 3 uploads/week after an October 6–7/week sprint; durations rose from a 45 s median (first 12) to ~61–63 s.
+
+**Hard boundary (non-negotiable):** study and re-implement the *method and patterns*; **never** reuse the channel's stories, scripts, characters, names, voice identity, branding, thumbnails, footage or music. Every "how to reproduce" instruction below produces original work. Sections §4 list what was checked/added in this update; §5 is the actionable production checklist.
+
+---
+
+## 1. The channel in one page
+| Dimension | Fact (source) |
+|---|---|
+| Channel | Ricks Clips — `@RicksClips3000` — `UC_VeFWlNnRIg558hAeIpJ4w`; 244K followers at 2026-12-15 snapshot; creator says he "loves doing voiceovers" (`CHANNEL_ANALYSIS.md`, refresh file) |
+| Catalogue | **152 public Shorts only** (no long-form), **494,958,245** total public views; 3 eras (`CHANNEL_ANALYSIS.md` §1–2) |
+| E1 early movie (8) | 2025-09-01 → 2026-02-08 · 71–109 s · 16:9-style padded vertical, older AI-movie experiments; one outlier hit (15.9M) · 0.35 uploads/wk |
+| E2 comedy skit (109) | 2026-04-06 → 2026-08-01 · 5–34 s (median 10 s), meme-y skits, 6.52 uploads/wk, median 528K views |
+| **E3 story short (35) — the target format** | 2026-10-07 → 2026-12-07 · **31–78 s (median 60 s)** · **median 7.9M views**, mean 9.54M, max 36.3M · 4.02 uploads/wk · median gap 26.4 h · like-rate 2.16% |
+| Era changes | Two dark gaps (56 and 66 days) bracket format rebuilds: E2→E3 is a step change in median views (0.7M → 9.8M), not a ramp (`CHANNEL_ANALYSIS.md` §2–4) |
+| Why views vary in E3 | Craft is constant; **topic/title** drives variance — school-explainer titles ("The Science Behind Slot Machines" 175K, "How Painkillers Actually Work" 346K) sit at the bottom; concrete subject + odd/impossible detail titles sit at the top (`CHANNEL_ANALYSIS.md` §5, §8; `STORYTELLING_METHOD.md` §2) |
+
+---
+
+## 2. Master pattern checklist (every dimension)
+
+Legend: **M** = quantitatively measured, **O** = directly observed in frames/audio/transcript, **I** = inferred (weak/strong), **U** = unknown. "Target" is the E3 reference median (range) from `research/evidence/aggregates.json` (n=25 E3 videos) unless noted.
+
+### A. Format, cadence and packaging
+| # | Pattern | What the channel does | Numbers / targets | Our original implementation |
+|---|---|---|---|---|
+| 1 | Format | 9:16 Shorts, single narrator, 3–6 sets, one twist, no CTA (M/O) | 31–78 s, median 60 s, 112–295 words | `research/PRODUCTION_CADENCE.md`, `src/tools/build_poc.py` (poc 22 s profile; standard 45–65 s in `script_lint.py`) |
+| 2 | Cadence | 4 uploads/week in E3, 1–2 day gaps; eras rebuilt between (M) | uploads/wk 4.02; median gap 26.4 h | `PRODUCTION_CADENCE.md` §2 (3–5/wk target, gates G1–G10); `src/tools/cadence_status.py`; `CONTENT_BACKLOG.json` (11 original ideas) |
+| 3 | Title formula | Concrete object/person + impossible/odd detail; openings "The/Why/How/What/He…" (M/O) | 32 chars / 6 words median (16–45, 3–8 words); best openers Why 10.05M, What 10.88M, The 9.24M; worst "This…" 1.74M | `research/THUMBNAIL_AND_PACKAGING.md` §1 (formula bank + tests); `src/tools/script_lint.py::lint_title`; `release_package.py` metadata lint |
+| 4 | Thumbnails / packaging | No custom thumbnails: auto frame; vertical picture centred on 1280×720 with blurred sides; in-frame face/hero prop + one readable caption word (O) | read at 1/10 scale; 1 focal face or hero prop; ≤2 competing focal points | `THUMBNAIL_AND_PACKAGING.md` §2; `release_package.py` generates 3× 9:16 frames + 3× 16:9 blurred-panel cards |
+| 5 | Descriptions / hashtags | Minimal description, no CTA; E2 used `#shorts #movie`, E3 usually none (M/O) | 1–2-sentence recap + 3–5 hashtags + credits (original policy) | `COMPLETE_PATTERN_PLAYBOOK` §5; `release_package.py` builds description + credits |
+| 6 | Packaging non-negotiables | Truthful promise: title + thumbnail + first 5 s all deliver the same story (O) | — | `THUMBNAIL_AND_PACKAGING.md` §1.3 honesty test; G1/G7 gates |
+
+### B. Script and story
+| # | Pattern | What the channel does | Numbers / targets | Our implementation |
+|---|---|---|---|---|
+| 7 | Idea lanes | Everyday object/place/rule + hidden mechanism + "impossible" outcome; historical, engineering, psychology, cons/psychology, odd institutions (O/M) | E3 categories: tech/engineering 11, money/gambling/cons 10, psychology 6, weird rules 4, other 4 (title heuristic, `category_stats.json`) | `research/CONTENT_BACKLOG.json` (original ideas in distinct lanes); `STORYTELLING_METHOD.md` §2 |
+| 8 | Story skeleton | Hook → "You see," context → 2–3 failed tries ("Nothing.") → "Wait…?" question → mechanism turn → twist/payoff → final image; no CTA; no loop (M/O) | "You see" present in most E3; "Wait" beat common; CTA = 0 (`script_addendum.json`) | `STORYTELLING_METHOD.md` §4–5, §10–11; `script_lint.py` required+advisory checks |
+| 9 | Hook | First frame mid-action, first word at 0.00 s, concrete and slightly absurd sentence; text+voice+picture say the same thing (O/M) | first word 0.0 s in all sampled; first sentence ~6–12 words; 2nd visual beat by ~2.5 s | `STORYTELLING_METHOD.md` §3; `build_poc.py` shot s01; `script_lint` hook check |
+| 10 | Language & pace | Short present-tense sentences, quoted lines, concrete numbers, everyday analogy; fast narration; no dead air (M/O) | 225 words (112–295); 15.6 words/sentence; 3.71 w/s whole (3.34–4.09); max pause ≤0.56 s; end 0.35 s after last word (0.09–0.75) | `VOICE_PRODUCTION.md`; `src/tools/tighten_voice.py` (silence-only trim); `align.py`; `script_lint.py` |
+| 11 | Word-timed structure | Voice is generated first; cut/caption/SFX timings lock to word timestamps (I, strongly supported: cuts on words, word-by-word captions) | composition every ≤2.2 s; cuts on word onsets | `src/tools/build_poc.py` word-range → shot mapping; `director.py`; `cue_engine.py` |
+
+### C. Voice, captions, sound
+| # | Pattern | What the channel does | Numbers / targets | Our implementation |
+|---|---|---|---|---|
+| 12 | Voice-over identity | One consistent narrator per era; energetic storyteller; E3 F0 ~176–212 Hz, wide melody; no character voices (M/I) | F0 median ~194 Hz; pitch span **13.4 st p10–p90 (12.4–14.8)**; voice loudness range ~14.4 dB | `VOICE_PRODUCTION.md` §9–12; `src/tools/voice_gen.py` (licensed Piper `en_US-ljspeech-high` + original Praat-PSOLA prosody contour auto-calibrated to 13.1 st; human/`file` engine available) |
+| 13 | Voice processing | Tight speech, almost no silent gaps, −17 LUFS voice level (M) | vocals −17.3 LUFS (−19.3…−17.2); first word 0.0 s; end 0.35 s after last word | `tighten_voice.py`, `align.py`, `mixer.py` |
+| 14 | Captions / subtitles | Word-by-word, 1–2 words per card, white heavy rounded sans, thick dark outline, lower-middle third; pop-in; every word shown once (O/M) | caption band centre **1296/1920** (1236–1344); band height ~264 px; 100% transcript coverage in read-back checks | `CAPTION_SYSTEM.md`; `src/tools/captions.py` (ASS + cards.json + read-back fixes); `compositor.draw_caption` / EEVEE post; OFL Baloo 2 |
+| 15 | Music bed | Continuous, own-track per video, acoustic/percussive bed, mood shift at twist, sits well under voice (M) | **16.6 dB under voice** (13.7–20.6); tempo ~117.5 BPM (103–129); silent ≤20% (median 3.9%) | `SOUND_DESIGN.md`; `src/tools/synth_audio.py` (procedural own-work bed), `cue_engine.py` (3 sections A/B/C) |
+| 16 | SFX / accents | Whooshes on camera moves, foley on contact, chimes on reveals; ~1 hit/s (M) | **9.5 hits/10 s** (3.0–16.8); median peak **−10.7 dB rel voice**; 37.5% of composition changes accented | `SOUND_DESIGN.md`; `synth_audio.py` (13 SFX/ambience families); `cue_engine.py` |
+| 17 | Mix / mastering | Tight radio-style master (M) | **−14.1 LUFS**; true peak **−2.1 dBFS** (−3.5…−1.3); LRA 2.2 LU | `src/tools/mixer.py` (stems, look-ahead limiter at −4 dBFS ceiling for AAC headroom, loudness normalise) |
+
+### D. Visual style — 2D, 3D, characters, animation
+| # | Pattern | What the channel does | Numbers / targets | Our implementation |
+|---|---|---|---|---|
+| 18 | Overall look | **2D flat "paper-cutout" characters with hand-drawn brush outlines acting inside richly shaded, depth-rich stylised worlds** (mixed art routes: soft 3D-rendered diorama sets in many E3 videos; flatter 2D-illustrated sets in some, e.g., office cubicle rooms) — strong DOF, glow, saturated palettes, real architectural detail (O/I) | brightness 0.57 (0.33–0.72), saturation 0.45 (0.28–0.65), contrast 0.19 (0.15–0.24), colourfulness 63.3 (39.2–90.0), edge density 0.05, flashes 0 (0–4) | `VISUAL_STYLE_BIBLE.md` (original "Lantern & Ink" spec with deliberate differences §8); `src/blender/` EEVEE 3D dioramas + unlit Lantern Rig cards; 2D compositor fallback (`src/render/`) |
+| 19 | Characters | White round/oval paper faces (unlit — never tinted by scene light), heavy brown/black outline, dot/hollow eyes, thick expressive brows, no nose, simple coats/uniforms/hats, moustaches/beards, 2–3 head-height bodies with thin limbs; new cast per story; crowd extras (O/M) | 2.13 white heads/frame (0.92–5.34); 3+ characters in 35.8% frames (3.8–74.0); 0 characters in 24.3% (6.5–49.4); close-up head 16% of width p50 / 39% p90 | `CHARACTER_SYSTEM.md`; `src/rig/` Lantern Rig v1 (16 expressions, 18 arm poses, 24 actions, 2-bone IK, casts `keeper`, `apprentice`, `harbourmaster`); `VISUAL_STYLE_BIBLE.md` §3 |
+| 20 | 2D animation / acting | Keyframed cutout puppets: pose pops on word beats, anticipation holds, blink, brows/eye expressions, body lean/bob, arm gestures/IK reach, walk/run/jump/fall/turn/sit/lie actions; reaction faces and sweat drops (M/O/I) | expression switches at word/phrase boundaries; gestures on stressed words | `CHARACTER_ANIMATION_LIBRARY.md`; `src/rig/anim.py`, `lantern_rig.py`, `cast.py`, `bake.py`, `qa_rig.py`; `CARTOON_RIG` action reel `projects/_rig/` |
+| 21 | 3D world / sets / buildings / architecture | Every sentence gets its own staged miniature world: historical halls/palaces, prisons, bank vaults, ships, castles, canyons/railroads, streets/traffic, offices, factories, labs; real architecture (arches, columns, mouldings, beams, panelled doors, windows, banners, stained glass, statuary), textured grounds, clutter, depth fog/DOF, in-world signage with real typography (O) | 3–6 distinct sets + 1 analogy set per video; 13–44 compositions (median 30); set changes every ≤2.2 s | `WORLD_AND_ENVIRONMENT_SYSTEM.md`; `src/blender/sets_bl.py` (4 original dioramas, 1351 objects) + `src/render/sets.py` fallback; `src/tools/build_poc.py` shot templates |
+| 22 | Locations taxonomy (gap-closed here) | Locations are **story-specific, not stock**: palaces/throne halls, pirate/merchant ships, canyon railway + trestle, bank vault + tunnel, prison cells, walled castles/courtyards, city intersections/parking lots/streets, offices/cubicle rooms, mines, roller-coaster tracks, forests/big trees, labs/spacecraft; exteriors show sky/hills/sea for scale; macro location inserts (car interior, steering wheel) (O) | one location family per story beat; exteriors + interiors alternate | `WORLD_AND_ENVIRONMENT_SYSTEM.md` §1–3; `CONTENT_BACKLOG.json` lists `sets` per idea; `src/blender/sets_bl.py` |
+| 23 | Maps, diagrams, cross-sections, insets (gap-closed here) | **No literal cartographic maps** were found: the word "map" appears only figuratively in 2/30 sampled transcripts ("stars that aren't on any map", "pull out a little map?"), zero geographic-map terms in the 30-transcript keyword scan, and the reviewed E3 contact sheets (railroad, bank tunnel, cart/army, storm-oil ship, Japan office, traffic city, jar/palace) contain no map graphics. Spatial/technical explanation is done instead with: **wide aerial "living-map" miniature shots** (city grid, canyon, palace exterior, parking lot), **cross-section/cutaway mechanism sets**, **circular magnifier/iris insert close-ups** (e.g., VS1Z "even a…" ring inset), **diagram-style in-world boards/signs** ("FIRST LINE IN GETS IT ALL!", "ROUTE 9"), **macro prop shots** (spikes, arrows, steering column, jar handles), and **push-through/scale-jump camera moves** (O/M) | if you add an explicit map shot: keep it a physical in-world prop (paper map on a table, brass relief map) with the same palette/typography; never a flat UI screenshot | cutaway set: `lens_cutaway` in `sets_bl.py` + `src/render/sets.py`; circular-inset guidance in `CAMERA_AND_CINEMATOGRAPHY.md` (look-through iris) & `TRANSITIONS_LIBRARY.md` T9; rule: use 3D miniatures/cutaways before flat diagrams |
+| 24 | Props, signage, typography | Hero props (giant jar, vault door, spike, storm-oil lamp, cart, arrows, clock) get macro close-ups; 2–6 in-world signs with real words per video; banners, labels, badges, heraldry (O) | hero prop macro 1–2 s hold; signs readable at phone size | `WORLD_AND_ENVIRONMENT_SYSTEM.md` §1.4; `src/blender/text_specs.py` (baked OFL label textures); `compositor.draw_prop_world` |
+| 25 | Physics & interaction | Cartoon-plausible physical comedy: rigid-body tumbles, rope/arrow bundles, cart holes, liquid pours, falling/jumping, pushes; exaggerated squash/impact FX (O/I) | — | `PHYSICS_SYSTEM.md`; `VISUAL_EFFECTS_LIBRARY.md`; `src/render/compositor.py` FX; EEVEE FX pool |
+| 26 | VFX & ambient life | Sparks, steam/smoke, dust motes, glints, glows, lightning (rare, literal), rain, waves, fire flicker, flags/curtains, clocks, birds/gulls, crowds, drifting clouds (O/M) | every frame alive: any-motion 97.5%, local 96.1%, dead 2.45% | `VISUAL_EFFECTS_LIBRARY.md`; `sets_bl.py` per-frame animation callbacks; `stage.py` FX pool; `compositor.dynamic_overlay` |
+| 27 | Lighting & rendering | Soft key light with long shadows, warm practicals vs cool ambient, strong DOF (background blur), bloom/glow on emissives, vignette, per-scene grade that shifts with story time (day → storm night → lamp-lit room → dawn) (O/M) | DOF: subject sharp, background strongly blurred; flashes ≤1 literal | `LIGHTING_AND_RENDERING.md`; `src/blender/` lights + DOF f/2.4 + post bloom/grade; `compositor.bloom/grade/apply_tint` |
+| 28 | Camera & cinematography | One continuous feeling: fast ease-out arrival (0.3–0.6 s) → slow drift with slight roll → new composition; push-ins dominate; pull-back reveals; orbits, tilt-ups, follow-object, foreground wipes, push-through object, look-through iris, speed whip, cross-section dive (M/O) | zoom-in 52.8% (29–76), zoom-out 19.8% (12–44), roll active 36% (12–62), fast-move 31.9% (10–59), drift 54.4% (39–79), mean speed 180.7 px/s, median 51.1 px/s, reversals 68.7/min, camera moving 80.5% frames | `CAMERA_AND_CINEMATOGRAPHY.md`; `src/planner/director.py` (4-key grammar); EEVEE `CAM_TUNE` documented gain |
+| 29 | Transitions & rhythm | Mostly soft/moving transitions (both shots moving the same direction during the dissolve), occasional hard cut on a word; new composition ≤2.2 s (M) | 30 events (13–44), avg 2.06 s (1.38–3.46), median gap 1.5 s; hard cuts median 0 (0–10) | `TRANSITIONS_LIBRARY.md`; `director.py` moving-dissolve blend states; `post.py`/compositor blend |
+| 30 | Motion density | Something meaningful moves every frame across ≥7 motion layers; no dead frames, no unmotivated bouncing (M) | moving area 33.4% (16.1–52.3); dead 2.45%, longest dead 0.43 s | `QUALITY_ASSURANCE.md`; `src/tools/qa_gate.py` MOT/CAM/CMP/VIS/CAP/AUD checks; final PoC: moving area 31.3%, dead 1.03% |
+
+### E. Technical quality and production method
+| # | Pattern | What the channel does | Numbers / targets | Our implementation |
+|---|---|---|---|---|
+| 31 | Video quality (delivered stream) | Delivered to us by yt-dlp as **AV1 (Main), 608×1080, 30.00 fps, yuv420p bt709, ~0.9 Mbps video + AAC stereo ~128 kbps, 44.1 kHz** (this is YouTube's transcode — NOT the authoring export) (M) | consistent 30 fps, 608×1080 across all 25 E3 samples; no dropped/odd fps | `LIGHTING_AND_RENDERING.md` §7; `technical_probe.json`; our master: 1080×1920 H.264 High 30 fps + AAC 48 kHz 256k (QA gate checks) |
+| 32 | How the channel is made (method; O/I/U) | See §2 workflow below | — | our equivalent: `src/` pipeline (Phases 1–7); `research/CLAUDE.md`; `PRODUCTION_ARCHITECTURE.md` |
+| 33 | Retention & attention devices | Structural devices only — no public retention data exists: first-frame action, triple-channel hook, ≤2.2 s new compositions, scale alternation macro↔wide↔face, pattern interrupts ("Wait…?"), quoted dialogue, chapter time markers, reaction faces, rising stakes, twist, final image, cut 0.35 s after last word (O/I; **estimates only**) | retention/CTR/revenue unknown and unobservable (EV-46) | `RETENTION_TECHNIQUES.md`; `STORYTELLING_METHOD.md`; QA gate; G1–G10 gates |
+| 34 | Unknowns / non-verifiable | Actual authoring tools/engine; original export resolution/codec; whether voice is human or synthetic; TTS provider; music/SFX sources; prompt/toolchain; retention/CTR/RPM; exact creator workflow | — | `UNKNOWN_AND_UNVERIFIED_FINDINGS.md`; `TOOL_COMPARISON.md` §1; EV-46 |
+
+---
+
+## 3. How a Ricks Clips E3 video is made — reconstructed method (confidence-labelled)
+1. **Pick a "how did that work?" premise** in an everyday lane (engineering, cons/gambling, psychology, weird rules) and wrap it in a person + concrete object + impossible-sounding detail. *(O/M: E3 titles, transcripts, category stats)*
+2. **Write a ~225-word, ~60 s script** in the fixed skeleton: hook sentence → "You see," context → failed tries → "Wait…?" → mechanism turn → twist → final image; short sentences; quoted line; no CTA. *(M/O: transcripts, script_addendum)*
+3. **Generate the voice first** — one consistent, melodic narrator at ~3.7 w/s, tight but not rushed, first word at 0.00 s; end 0.35 s after last word. *(I, strongly supported by word-locked captions/cuts and consistent timbre/F0; whether human or TTS is unverifiable)*
+4. **Get word-level timings** and drive everything from them: captions, shot changes, acting beats, SFX placement. *(I/O: word-by-word captions, cuts on words, accents at reveals)*
+5. **Plan one composition per clause** (≈30 compositions, new picture every ~2 s) with a deliberate scale ladder: aerial/wide → medium actor → macro hero prop → cutaway/cross-section → reaction close-up. *(M/O: event counts, contact sheets)*
+6. **Build/choose a story-specific world per beat** — stylised 3D-rendered diorama sets (or flat illustrated rooms) with real architecture, textured grounds, clutter, signage and depth fog; plus one cutaway/analogy set. *(O/I: frames; garbled signage and warped details suggest some backgrounds come from generative image/video tools, others look hand-built 3D — multiple art routes)*
+7. **Pop 2D paper-cutout characters into the world** — white unlit faces, thick outlines, simple clothes/hats, thick brows; pose/expression keys timed to words, blink/idle, gestures, crowd extras. *(O/I)*
+8. **Animate a camera** with the two-speed grammar: fast ease-out arrival → slow drifting push with slight roll → next beat; add foreground occluders, push-throughs, iris/whip transitions; moving dissolves between compositions. *(M/O/I)*
+9. **Layer the living environment** — flickering lamps/fires, flags, curtains, clocks, dust, smoke/steam, weather, water, animals, sparks, glints — so every frame moves. *(M/O)*
+10. **Burn word-by-word captions** — 1–2 words, heavy white rounded font with dark outline, centre ~1296/1920, pop-in, on top of everything. *(O/M)*
+11. **Mix** a continuous acoustic-style music bed ~16.6 dB under the voice (with a twist-section mood change), ~9.5 SFX accents/10 s at around −11 dB rel voice, master −14 LUFS / true peak −2 dBFS, end on the last image. *(M)*
+12. **Export vertical 1080×1920 30 fps**, publish 4×/week; iterate topics/titles from own-channel data while keeping craft constant. *(I for export settings; M for cadence; retention/private data unknown)*
+
+**What is definitely not happening / not supported:** there is no evidence the creator uses any specific engine (Blender, After Effects, etc.) — only that the output is consistent with a hybrid 2D-cutout-over-3D/illustrated pipeline; the 608×1080 AV1 file is YouTube's transcode, not the source export; no public retention or revenue data exists.
+
+---
+
+## 4. Gap check & changes in this update (2026-12-16)
+| Checked against your list | Status before | What was found / added |
+|---|---|---|
+| "How he is making video" (method) | scattered across TOOL_COMPARISON / PRODUCTION_ARCHITECTURE / UNKNOWN | **Consolidated §3 12-step reconstructed pipeline** with confidence labels |
+| Video style | covered (`VISUAL_STYLE_BIBLE.md`, `CHANNEL_ANALYSIS.md`) | summarised §2 pattern 18; confirmed **hybrid look**: flat 2D cutout cast over soft-shaded 3D dioramas in most E3 videos; some flatter 2D-illustrated sets (e.g., office rooms in "The Job Nobody Wants in Japan") |
+| Script | covered (`STORYTELLING_METHOD.md`, script addendum) | summarised patterns 7–11; beat skeleton and numbers |
+| 3D | covered (`WORLD_AND_ENVIRONMENT_SYSTEM.md`, `LIGHTING_AND_RENDERING.md`) | confirmed from contact sheets: theatre-like 3D sets (palace hall, ship deck, canyon railway, bank vault, castle courtyard, city streets, roller-coaster, office); our EEVEE stage already built |
+| 2D | covered (`CHARACTER_SYSTEM.md`, `VISUAL_STYLE_BIBLE.md`) | confirmed 2D cutout cast; our Lantern Rig |
+| Animations | covered (`CHARACTER_ANIMATION_LIBRARY.md`, `PHYSICS_SYSTEM.md`) | summarised patterns 20, 25 |
+| **Map** | **not covered** | **Added pattern 23**: no literal cartographic maps observed in the 30-video sample reviewed (0/30 transcript keyword scan; "map" only figurative in 2/30; no map frames in the seven E3 contact sheets examined at 1 fps). The channel's spatial/mechanism explanation substitutes: wide aerial miniature "living-map" shots, cutaway/cross-section sets, circular magnifier/iris inserts, in-world diagram boards/signage, macro prop shots. Guidance added for adding a physical-prop map shot in the same style if desired. Evidence: EV-48. |
+| Locations | covered in WORLD doc; no single list | **Added pattern 22 locations taxonomy** (palace/throne hall, ships, canyon railway, bank vault, prison, castle, city streets/parking, office, mine, forest, roller coaster, lab/space) with "story-specific, not stock" rule |
+| Buildings / architecture | covered in WORLD §1.2 | summarised in patterns 21–22 (arches, columns, mouldings, beams, panelled doors, windows, banners, statuary, signage) |
+| Voice over | covered (`VOICE_PRODUCTION.md`) | confirmed channel self-description "loves doing voiceovers"; summarised patterns 12–13 |
+| Characters | covered (`CHARACTER_SYSTEM.md`) | summarised pattern 19 |
+| Subtitles | covered (`CAPTION_SYSTEM.md`) | summarised pattern 14 |
+| Video quality | covered (`technical_probe.json`, `LIGHTING_AND_RENDERING.md` §7) | summarised pattern 31: delivered stream is AV1 608×1080 30 fps ~0.9 Mbps + AAC 128 kbps 44.1 kHz (YouTube transcode) across all 25 E3 samples; authoring resolution unknown |
+| Extras you did not list but matter | already in research | titles (3), thumbnails/packaging (4–6), music bed (15), SFX (16), mastering (17), VFX/ambient life (26), lighting (27), camera (28), transitions (29), motion density (30), retention structure (33), unknowns (34) |
+| Channel refresh | — | Re-pulled 2026-12-16: **152 Shorts, same IDs/order, no new uploads** (EV-47); channel blurb recorded |
+
+**Evidence added this update:** `EVIDENCE_REGISTRY.json` EV-47 (refresh: unchanged catalogue + channel blurb), EV-48 (map/diagram finding), both with the 9 required fields; `raw/refresh_2026-12-16/` snapshots; this playbook; session record `SESSION_HISTORY.md`.
+
+---
+
+## 5. Actionable checklist: making a similar *original* trending video
+Follow in order; each gate must pass before the next. Full cadence/commands in `research/PRODUCTION_CADENCE.md` and `research/CLAUDE.md`.
+
+| Step | Do | Target / rule | Tool / file |
+|---|---|---|---|
+| 1 | Pick a backlog idea or write a new original premise: concrete object/person + odd detail + real mechanism + twist; originality/title search | 45–60 s format; 170–240 words; one lane (engineering / cons / psychology / weird rules) | `research/CONTENT_BACKLOG.json`; `EPISODE_BRIEF_TEMPLATE.md` |
+| 2 | Draft script in the beat skeleton: hook (≤12 words, first frame mid-action) → "You see," → 2–3 tries → "Wait…?" → mechanism → twist → final image; no CTA; 3 title candidates; 1–2 sentence description + 3–5 hashtags + credits | 225 words; 15–16 words/sentence; 3.5–3.9 w/s pace; 3–8 word title ≤45 chars | `script_lint.py` (standard profile; G1) |
+| 3 | Voice first: generate a licensed/human narration take + original prosody contour (or human recording); tighten silence only | first word 0.0 s; max pause ≤0.7 s; F0 span 12.4–14.8 st; voice −17 LUFS | `voice_gen.py`, `tighten_voice.py`, `align.py`, `captions.py` (G2) |
+| 4 | Lock the timeline to word timestamps: 12+ shots / ~30 compositions, every ≤2.2 s; scale ladder wide→macro→cutaway→reaction; one new set family per beat incl. a cutaway/analogy set; hero-prop macro; 2–6 in-world signs | moving area ≥30%; dead ≤4.5%; camera grammar targets from §2 pattern 28 | `build_poc.py` story templates, `director.py`, `src/blender/` sets/typography, `src/rig/` cast (G3) |
+| 5 | Cast & animate: new original cast per video; expressions/gestures on words; living environment (lamps, steam, dust, rain, gulls, clocks, flags); FX at beats (splash, glints, glow, sparks) | 3+ characters ~25–40% frames; zero-character 15–25% | `src/rig/cast.py`, `lantern_rig.py`, `anim.py`; `sets_bl.py` dynamics; `stage.py` FX pool |
+| 6 | Sound: new own-work music bed (~117 BPM) with mood change at twist; 7–10 SFX accents/10 s; mix to −14 LUFS / ≤−2 dBTP; captions 1–2 words at band centre ~1260–1300 (QA), 100% read-back | bed 14–20 dB under voice; captions 100% coverage | `cue_engine.py`, `synth_audio.py`, `mixer.py`, `captions.py` |
+| 7 | Render preview (540×960), run automated QA + review contact sheet; fix; render final 1080×1920 30 fps | QA gate PASS; manual scorecard ≥85 (no CF); licence gate PASS | `build_poc.py`, `qa_gate.py`, `manual_scorecard`, `assets_registry.py` (G4–G6) |
+| 8 | Package release candidate (hashed zip: video, stems, captions, cue sheet, QA, provenance, metadata, thumbnails, checklist) and update cadence board | manifest checks all true; `release_candidate_not_published` | `release_package.py`, `cadence_status.py` (G7) |
+| 9 | Publish only with recorded owner approval; upload manually; log row; after 48 h / 7 d copy own-Studio metrics; review which hook/title/topic worked | never claim reference retention/CTR/revenue | `projects/_cadence/approval_log.md`, `PUBLISH_CHECKLIST.md`, `published_log.csv`, `analytics_tracker.csv` (G8–G10) |
+
+**Quality bars to beat at every release (reference E3 medians):** 60 s / 225 words / 3.7 w/s · 30 compositions (≤2.2 s each) · camera moving ~80% frames, roll ~36%, push-in ~53% · moving area ~33%, dead ~2.5% · brightness ~0.57, saturation ~0.45, contrast ~0.19, colourfulness ~63 · captions centre ~1296/1920 · bed 16.6 dB under voice, 9.5 accents/10 s, −14.1 LUFS / −2.1 dBFS TP · title 32 chars / 6 words · 3–6 sets + cutaway · 2D cutout cast on 3D dioramas · no CTA.
+
+---
+
+## 6. Where to read deeper
+`CHANNEL_ANALYSIS.md` (eras, titles, performance, categories, thumbnail census) · `STORYTELLING_METHOD.md` (script formulas, beats, hooks) · `VISUAL_STYLE_BIBLE.md` (look + original differences) · `CHARACTER_SYSTEM.md` / `CHARACTER_ANIMATION_LIBRARY.md` · `WORLD_AND_ENVIRONMENT_SYSTEM.md` · `CAMERA_AND_CINEMATOGRAPHY.md` · `TRANSITIONS_LIBRARY.md` · `LIGHTING_AND_RENDERING.md` · `VISUAL_EFFECTS_LIBRARY.md` · `PHYSICS_SYSTEM.md` · `VOICE_PRODUCTION.md` · `SOUND_DESIGN.md` · `CAPTION_SYSTEM.md` · `RETENTION_TECHNIQUES.md` · `THUMBNAIL_AND_PACKAGING.md` · `TOOL_COMPARISON.md` · `PRODUCTION_ARCHITECTURE.md` · `QUALITY_ASSURANCE.md` · `UNKNOWN_AND_UNVERIFIED_FINDINGS.md` · `EVIDENCE_REGISTRY.json` · `evidence/*.json` · `PRODUCTION_CADENCE.md`.

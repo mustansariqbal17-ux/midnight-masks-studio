@@ -1,0 +1,56 @@
+{
+  "file": "audio/mix_master.wav",
+  "lufs_integrated_measured": "see qa/metrics.json after encode",
+  "cues": {
+    "stamp_contact": {
+      "frame": 1263,
+      "seconds": 42.1,
+      "peak_dbfs": -3.6,
+      "local_peak_above_pre_dbd": -0.3,
+      "rms_env_max_dbfs": -12.1
+    },
+    "vault_door_clunk": {
+      "frame": 323,
+      "seconds": 10.77,
+      "peak_dbfs": -2.6,
+      "local_peak_above_pre_dbd": 1.1,
+      "rms_env_max_dbfs": -10.7
+    },
+    "box7_open": {
+      "frame": 725,
+      "seconds": 24.17,
+      "peak_dbfs": -5.3,
+      "local_peak_above_pre_dbd": -2.8,
+      "rms_env_max_dbfs": -14.6
+    },
+    "cash_reach_tap": {
+      "frame": 563,
+      "seconds": 18.77,
+      "peak_dbfs": -10.3,
+      "local_peak_above_pre_dbd": -4.5,
+      "rms_env_max_dbfs": -20.8
+    },
+    "open_neon_pop": {
+      "frame": 1558,
+      "seconds": 51.93,
+      "peak_dbfs": -3.2,
+      "local_peak_above_pre_dbd": -0.7,
+      "rms_env_max_dbfs": -10.1
+    },
+    "register_ding": {
+      "frame": 1568,
+      "seconds": 52.27,
+      "peak_dbfs": -6.6,
+      "local_peak_above_pre_dbd": -4.1,
+      "rms_env_max_dbfs": -16.8
+    },
+    "sunrise_bird1": {
+      "frame": 1370,
+      "seconds": 45.67,
+      "peak_dbfs": -5.8,
+      "local_peak_above_pre_dbd": -2.9,
+      "rms_env_max_dbfs": -16.0
+    }
+  },
+  "note": "Measured signal only; cannot identify what a listener hears or judge artistic fit."
+}

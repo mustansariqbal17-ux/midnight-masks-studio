@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+exec "$ROOT/.venv/bin/python" "$ROOT/studio/produce.py" "$@"

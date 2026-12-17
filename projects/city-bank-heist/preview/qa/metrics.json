@@ -1,0 +1,204 @@
+{
+  "file": "preview_540.mp4",
+  "frames": 1629,
+  "expected_frames": 1629,
+  "seconds": 54.3,
+  "width": 540,
+  "height": 960,
+  "fps": 30.0,
+  "codec": "h264",
+  "luma_median_0_255": 92.6,
+  "black_frames": 0,
+  "near_duplicate_pairs": 0,
+  "active_pairs": 1628,
+  "active_pairs_pct": 100.0,
+  "largest_picture_changes_s": [
+    [
+      27.67,
+      102.8
+    ],
+    [
+      49.47,
+      96.0
+    ],
+    [
+      36.97,
+      90.5
+    ],
+    [
+      44.53,
+      86.8
+    ],
+    [
+      4.83,
+      81.0
+    ],
+    [
+      8.67,
+      76.5
+    ],
+    [
+      40.57,
+      63.8
+    ],
+    [
+      31.83,
+      62.2
+    ],
+    [
+      12.77,
+      45.1
+    ],
+    [
+      16.7,
+      44.1
+    ],
+    [
+      22.03,
+      38.4
+    ],
+    [
+      45.67,
+      29.7
+    ]
+  ],
+  "audio": {
+    "integrated_lufs": -14.0,
+    "lra_lu": 2.3,
+    "true_peak_dbtp": -2.0,
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "duration": 54.3
+  },
+  "captions": {
+    "cards": 57,
+    "covered_frames": 1560,
+    "coverage_pct_of_runtime": 95.8,
+    "max_card_seconds": 1.6,
+    "min_card_seconds": 0.5
+  },
+  "shots": [
+    {
+      "index": 1,
+      "shot": "skyline",
+      "start": 0,
+      "end": 145,
+      "frames": 145,
+      "median_changed_pct": 5.51,
+      "active_pairs_pct": 100.0
+    },
+    {
+      "index": 2,
+      "shot": "approach",
+      "start": 145,
+      "end": 260,
+      "frames": 115,
+      "median_changed_pct": 0.89,
+      "active_pairs_pct": 100.0
+    },
+    {
+      "index": 3,
+      "shot": "vault_door",
+      "start": 260,
+      "end": 383,
+      "frames": 123,
+      "median_changed_pct": 2.97,
+      "active_pairs_pct": 100.0
+    },
+    {
+      "index": 4,
+      "shot": "vault_cash",
+      "start": 383,
+      "end": 501,
+      "frames": 118,
+      "median_changed_pct": 6.56,
+      "active_pairs_pct": 100.0
+    },
+    {
+      "index": 5,
+      "shot": "cash_skip",
+      "start": 501,
+      "end": 661,
+      "frames": 160,
+      "median_changed_pct": 3.56,
+      "active_pairs_pct": 100.0
+    },
+    {
+      "index": 6,
+      "shot": "box7",
+      "start": 661,
+      "end": 830,
+      "frames": 169,
+      "median_changed_pct": 1.24,
+      "active_pairs_pct": 100.0
+    },
+    {
+      "index": 7,
+      "shot": "deed",
+      "start": 830,
+      "end": 955,
+      "frames": 125,
+      "median_changed_pct": 2.36,
+      "active_pairs_pct": 100.0
+    },
+    {
+      "index": 8,
+      "shot": "flashback",
+      "start": 955,
+      "end": 1109,
+      "frames": 154,
+      "median_changed_pct": 5.33,
+      "active_pairs_pct": 100.0
+    },
+    {
+      "index": 9,
+      "shot": "forged_mark",
+      "start": 1109,
+      "end": 1217,
+      "frames": 108,
+      "median_changed_pct": 5.48,
+      "active_pairs_pct": 100.0
+    },
+    {
+      "index": 10,
+      "shot": "stamp",
+      "start": 1217,
+      "end": 1336,
+      "frames": 119,
+      "median_changed_pct": 6.78,
+      "active_pairs_pct": 100.0
+    },
+    {
+      "index": 11,
+      "shot": "sunrise",
+      "start": 1336,
+      "end": 1484,
+      "frames": 148,
+      "median_changed_pct": 10.78,
+      "active_pairs_pct": 100.0
+    },
+    {
+      "index": 12,
+      "shot": "bakery",
+      "start": 1484,
+      "end": 1629,
+      "frames": 145,
+      "median_changed_pct": 1.27,
+      "active_pairs_pct": 100.0
+    }
+  ],
+  "checks": {
+    "frame_count_expected": true,
+    "dimensions_1080x1920": true,
+    "fps_30": true,
+    "no_black_frames": true,
+    "no_frozen_pairs": true,
+    "audio_present": true,
+    "loudness_near_-14": true,
+    "true_peak_at_most_-1.5": true,
+    "captions_valid": true,
+    "all_shots_have_motion": true
+  },
+  "verdict": "PASS"
+}
