@@ -18,11 +18,14 @@ midnight-masks-studio/
 │   ├── AGENT_PLAYBOOK.md
 │   ├── NEW_VIDEO_GUIDE.md
 │   ├── AI_MODEL_AND_TOOLS.md
+│   ├── PROMPTS_AND_BRIEFS.md     Exact director prompt classes, safety rules
+│   ├── TECHNICAL_SPEC.md         Picture/audio/timing/QA specification
 │   ├── REFERENCES_AND_STYLE_NOTES.md
 │   ├── REPOSITORY_MAP.md
 │   ├── WHAT_IS_INCLUDED.md
 │   ├── TROUBLESHOOTING.md
 │   ├── HOW_IT_WAS_MADE.md
+│   ├── RELEASE_NOTES_v1.0.0.md
 │   └── method/                    Authored general filmmaking method notes
 ├── studio/                       Reusable studio helper kit + manuals
 │   ├── resources/Baloo2-ExtraBold.ttf
